@@ -1,0 +1,105 @@
+Atomic Habits
+The Psychology of Money
+The Power of Habit
+Deep Work
+Digital Minimalism
+So Good They Can't Ignore You
+The Alchemist
+Brida
+Eleven Minutes
+The Pilgrimage
+Veronika Decides to Die
+Rich Dad Poor Dad
+Cashflow Quadrant
+Rich Dad's Guide to Investing
+Retire Young Retire Rich
+Rich Kid Smart Kid
+Think and Grow Rich
+Outwitting the Devil
+The Law of Success
+The Magic Ladder to Success
+Harry Potter and the Philosopher's Stone
+Harry Potter and the Chamber of Secrets
+Harry Potter and the Prisoner of Azkaban
+Harry Potter and the Goblet of Fire
+Harry Potter and the Order of the Phoenix
+Harry Potter and the Half-Blood Prince
+Harry Potter and the Deathly Hallows
+Fantastic Beasts and Where to Find Them
+The Hobbit
+The Fellowship of the Ring
+The Two Towers
+The Return of the King
+The Silmarillion
+The Children of Hurin
+The Da Vinci Code
+Angels and Demons
+Inferno
+Origin
+Digital Fortress
+The Lost Symbol
+Deception Point
+The Shining
+Carrie
+Misery
+The Stand
+It
+Doctor Sleep
+Pet Sematary
+1984
+Animal Farm
+Homage to Catalonia
+Down and Out in Paris and London
+Murder on the Orient Express
+Death on the Nile
+And Then There Were None
+The ABC Murders
+The Murder of Roger Ackroyd
+The Great Gatsby
+Tender Is the Night
+This Side of Paradise
+The Beautiful and Damned
+Pride and Prejudice
+Sense and Sensibility
+Emma
+Persuasion
+Mansfield Park
+Jane Eyre
+Villette
+Shirley
+The Professor
+Wuthering Heights
+Agnes Grey
+The Tenant of Wildfell Hall
+Little Women
+Good Wives
+Jo's Boys
+Little Men
+Dune
+Dune Messiah
+Children of Dune
+God Emperor of Dune
+Foundation
+Foundation and Empire
+Second Foundation
+The Martian
+Project Hail Mary
+Artemis
+Clean Code
+The Clean Coder
+Agile Software Development
+Clean Architecture
+The Pragmatic Programmer
+Programming Pearls
+Code Complete
+Head First Python
+Python Crash Course
+Think Python
+Automate the Boring Stuff with Python
+Learning Python
+Fluent Python
+Python for Data Analysis
+Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow
+Storytelling with Data
+SQL Cookbook
+Learning SQL
