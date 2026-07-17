@@ -226,7 +226,7 @@ Through this project, I gained practical experience in:
 
 ## 👩‍💻 Author
 
-**Jeni Melchius**
+**Jenihelan M**
 
 🎓 MCA Graduate (2025)
 
